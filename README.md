@@ -1,70 +1,40 @@
-# Getting Started with Create React App
+# Stonehaven Amateur Swimming Club website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+The official public website for Stonehaven Amateur Swimming Club, designed in Figma and built in React. It gives swimmers, parents and the committee one place for club news, coaching information, sponsors and how to join.
 
-## Available Scripts
+**Live site:** [stonehavenasc.co.uk](https://www.stonehavenasc.co.uk)
 
-In the project directory, you can run:
+**Tech:** React 18 · React Router · MUI · React Slick · AWS S3 · GitHub Actions · GitHub Pages
 
-### `npm start`
+<img src="https://sel-dev-bucket.s3.us-east-1.amazonaws.com/SASC/home.png" alt="Stonehaven ASC home page" width="800">
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## What I built
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- A 7-page React site (Home, About, Events/News, People, Supporters, Links, Contact) with React Router, a sidebar and top navigation built with MUI icons, and a photo carousel
+- Data-driven pages, such as supporter cards and grouped links, rendered from arrays, so the committee's updates are quick to make
+- Contact cards with a "Copy email address" button, so parents can reach the right person in one click
+- Images and sponsor logos served from AWS S3
+- A GitHub Actions workflow that installs, builds and deploys the site to GitHub Pages on a custom domain on every push to `main`
 
-### `npm test`
+## Decisions and trade-offs
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**Replacing the contact form.** The site originally had a contact form, which at different points used a small Node/Express backend with the Gmail API and a third-party email service. It depended on accounts linked to one person, needed ongoing maintenance and wasn't reliably delivering messages. I asked what the club actually needed: parents just need to reach the right person. Two clear contact cards do that, with nothing to break and no cost for a volunteer-run club.
 
-### `npm run build`
+## Working with the club
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+I work with the club committee to gather requirements, design pages in Figma and add features as the club's needs change, most recently a Supporters page thanking local sponsors.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## What's next
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Fix the 404 that appears when refreshing a page such as `/about` on GitHub Pages
+- Write tests with React Testing Library and add a test step to the deploy pipeline
+- Update the workflow to current Node and action versions
 
-### `npm run eject`
+## Run it locally
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Then open http://localhost:3000.
