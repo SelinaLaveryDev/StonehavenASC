@@ -6,7 +6,7 @@ The official public website for Stonehaven Amateur Swimming Club, designed in Fi
 
 **Tech:** React 18 · React Router · MUI · React Slick · AWS S3 · GitHub Actions · GitHub Pages
 
-<img src="https://sel-dev-bucket.s3.us-east-1.amazonaws.com/SASC/home.png" alt="Stonehaven ASC home page" width="800">
+<img src="src/Assets/home.png" alt="Stonehaven ASC home page" width="800">
 
 ## What I built
 
